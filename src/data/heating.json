@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-03",
   "gas": {
     "period": "2026-09",
     "from": "2025-10",
@@ -217,47 +217,47 @@
     "source": "https://www.eia.gov/naturalgas/monthly/"
   },
   "propane": {
-    "week": "2026-11-23",
-    "us": 2.813,
+    "week": "2026-11-30",
+    "us": 2.804,
     "byState": {
       "CT": {
-        "price": 4.309,
+        "price": 4.37,
         "area": "state"
       },
       "ME": {
-        "price": 3.657,
+        "price": 3.642,
         "area": "state"
       },
       "MA": {
-        "price": 3.779,
+        "price": 3.795,
         "area": "state"
       },
       "NH": {
-        "price": 3.897,
+        "price": 3.857,
         "area": "state"
       },
       "RI": {
-        "price": 4.116,
+        "price": 4.025,
         "area": "state"
       },
       "VT": {
-        "price": 3.973,
+        "price": 3.937,
         "area": "state"
       },
       "NJ": {
-        "price": 4.115,
+        "price": 4.102,
         "area": "state"
       },
       "NY": {
-        "price": 3.816,
+        "price": 3.806,
         "area": "state"
       },
       "PA": {
-        "price": 3.303,
+        "price": 3.271,
         "area": "state"
       },
       "IL": {
-        "price": 2.024,
+        "price": 2.026,
         "area": "state"
       },
       "IN": {
@@ -265,19 +265,19 @@
         "area": "state"
       },
       "MI": {
-        "price": 2.545,
+        "price": 2.488,
         "area": "state"
       },
       "OH": {
-        "price": 2.839,
+        "price": 2.827,
         "area": "state"
       },
       "WI": {
-        "price": 2.123,
+        "price": 2.119,
         "area": "state"
       },
       "IA": {
-        "price": 1.79,
+        "price": 1.772,
         "area": "state"
       },
       "KS": {
@@ -285,15 +285,15 @@
         "area": "state"
       },
       "MN": {
-        "price": 2.173,
+        "price": 2.133,
         "area": "state"
       },
       "MO": {
-        "price": 2.308,
+        "price": 2.31,
         "area": "state"
       },
       "NE": {
-        "price": 1.833,
+        "price": 1.826,
         "area": "state"
       },
       "ND": {
@@ -301,7 +301,7 @@
         "area": "state"
       },
       "SD": {
-        "price": 1.994,
+        "price": 1.998,
         "area": "state"
       },
       "DE": {
@@ -309,119 +309,119 @@
         "area": "state"
       },
       "DC": {
-        "price": 3.693,
+        "price": 3.68,
         "area": "R1Y"
       },
       "FL": {
-        "price": 5.16,
+        "price": 5.124,
         "area": "state"
       },
       "GA": {
-        "price": 3.316,
+        "price": 3.299,
         "area": "state"
       },
       "MD": {
-        "price": 3.916,
+        "price": 3.946,
         "area": "state"
       },
       "NC": {
-        "price": 3.742,
+        "price": 3.726,
         "area": "state"
       },
       "SC": {
-        "price": 3.758,
+        "price": 3.736,
         "area": "R1Z"
       },
       "VA": {
-        "price": 3.771,
+        "price": 3.741,
         "area": "state"
       },
       "WV": {
-        "price": 3.758,
+        "price": 3.736,
         "area": "R1Z"
       },
       "AL": {
-        "price": 3.714,
+        "price": 3.744,
         "area": "state"
       },
       "KY": {
-        "price": 2.933,
+        "price": 2.928,
         "area": "state"
       },
       "MS": {
-        "price": 3.209,
+        "price": 3.219,
         "area": "state"
       },
       "TN": {
-        "price": 3.376,
+        "price": 3.41,
         "area": "state"
       },
       "AR": {
-        "price": 2.638,
+        "price": 2.697,
         "area": "state"
       },
       "LA": {
-        "price": 3.105,
+        "price": 3.127,
         "area": "R30"
       },
       "OK": {
-        "price": 2.47,
+        "price": 2.477,
         "area": "state"
       },
       "TX": {
-        "price": 3.209,
+        "price": 3.212,
         "area": "state"
       },
       "AZ": {
-        "price": 2.813,
+        "price": 2.804,
         "area": "US"
       },
       "CO": {
-        "price": 2.504,
+        "price": 2.503,
         "area": "state"
       },
       "ID": {
-        "price": 2.779,
+        "price": 2.761,
         "area": "state"
       },
       "MT": {
-        "price": 2.278,
+        "price": 2.376,
         "area": "state"
       },
       "NV": {
-        "price": 2.813,
+        "price": 2.804,
         "area": "US"
       },
       "NM": {
-        "price": 3.105,
+        "price": 3.127,
         "area": "R30"
       },
       "UT": {
-        "price": 2.567,
+        "price": 2.563,
         "area": "state"
       },
       "WY": {
-        "price": 2.49,
+        "price": 2.515,
         "area": "R40"
       },
       "CA": {
-        "price": 2.813,
+        "price": 2.804,
         "area": "US"
       },
       "OR": {
-        "price": 2.813,
+        "price": 2.804,
         "area": "US"
       },
       "WA": {
-        "price": 2.813,
+        "price": 2.804,
         "area": "US"
       },
       "AK": {
-        "price": 2.813,
+        "price": 2.804,
         "area": "US"
       },
       "HI": {
-        "price": 2.813,
+        "price": 2.804,
         "area": "US"
       }
     },
@@ -429,211 +429,211 @@
     "source": "https://www.eia.gov/petroleum/heatingoilpropane/"
   },
   "oil": {
-    "week": "2026-11-23",
-    "us": 5.468,
+    "week": "2026-11-30",
+    "us": 5.271,
     "byState": {
       "CT": {
-        "price": 5.158,
+        "price": 4.949,
         "area": "state"
       },
       "ME": {
-        "price": 5.447,
+        "price": 5.249,
         "area": "state"
       },
       "MA": {
-        "price": 5.511,
+        "price": 5.302,
         "area": "state"
       },
       "NH": {
-        "price": 5.563,
+        "price": 5.353,
         "area": "state"
       },
       "RI": {
-        "price": 5.404,
+        "price": 5.215,
         "area": "state"
       },
       "VT": {
-        "price": 5.342,
+        "price": 5.173,
         "area": "state"
       },
       "NJ": {
-        "price": 5.599,
+        "price": 5.447,
         "area": "state"
       },
       "NY": {
-        "price": 5.732,
+        "price": 5.501,
         "area": "state"
       },
       "PA": {
-        "price": 5.25,
+        "price": 5.09,
         "area": "state"
       },
       "IL": {
-        "price": 5.058,
+        "price": 4.876,
         "area": "R20"
       },
       "IN": {
-        "price": 5.078,
+        "price": 4.771,
         "area": "state"
       },
       "MI": {
-        "price": 4.954,
+        "price": 4.671,
         "area": "state"
       },
       "OH": {
-        "price": 5.158,
+        "price": 5.096,
         "area": "state"
       },
       "WI": {
-        "price": 4.921,
+        "price": 4.668,
         "area": "state"
       },
       "IA": {
-        "price": 4.998,
+        "price": 4.651,
         "area": "state"
       },
       "KS": {
-        "price": 5.058,
+        "price": 4.876,
         "area": "R20"
       },
       "MN": {
-        "price": 5.134,
+        "price": 4.931,
         "area": "state"
       },
       "MO": {
-        "price": 5.058,
+        "price": 4.876,
         "area": "R20"
       },
       "NE": {
-        "price": 4.857,
+        "price": 4.549,
         "area": "state"
       },
       "ND": {
-        "price": 5.058,
+        "price": 4.876,
         "area": "R20"
       },
       "SD": {
-        "price": 5.058,
+        "price": 4.876,
         "area": "R20"
       },
       "DE": {
-        "price": 5.683,
+        "price": 5.571,
         "area": "state"
       },
       "DC": {
-        "price": 5.572,
+        "price": 5.382,
         "area": "R1Y"
       },
       "FL": {
-        "price": 5.546,
+        "price": 5.352,
         "area": "R1Z"
       },
       "GA": {
-        "price": 5.546,
+        "price": 5.352,
         "area": "R1Z"
       },
       "MD": {
-        "price": 5.724,
+        "price": 5.641,
         "area": "state"
       },
       "NC": {
-        "price": 5.478,
+        "price": 5.259,
         "area": "state"
       },
       "SC": {
-        "price": 5.546,
+        "price": 5.352,
         "area": "R1Z"
       },
       "VA": {
-        "price": 5.597,
+        "price": 5.423,
         "area": "state"
       },
       "WV": {
-        "price": 5.546,
+        "price": 5.352,
         "area": "R1Z"
       },
       "AL": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "KY": {
-        "price": 5.292,
+        "price": 5.114,
         "area": "state"
       },
       "MS": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "TN": {
-        "price": 5.058,
+        "price": 4.876,
         "area": "R20"
       },
       "AR": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "LA": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "OK": {
-        "price": 5.058,
+        "price": 4.876,
         "area": "R20"
       },
       "TX": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "AZ": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "CO": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "ID": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "MT": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "NV": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "NM": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "UT": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "WY": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "CA": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "OR": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "WA": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "AK": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       },
       "HI": {
-        "price": 5.468,
+        "price": 5.271,
         "area": "US"
       }
     },
